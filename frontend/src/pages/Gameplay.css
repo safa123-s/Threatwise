@@ -1,0 +1,112 @@
+/* Gameplay Placeholder Page Styles — Playful Game Stage */
+.gameplay-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.15rem;
+}
+
+.gameplay-hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.hud-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.42rem 0.9rem;
+  border-radius: var(--radius-full);
+  background: var(--color-yellow-soft);
+  border: 2.5px solid var(--color-ink);
+  box-shadow: 2px 2px 0 var(--color-ink);
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.gameplay-stage {
+  background:
+    radial-gradient(rgba(30, 27, 24, 0.08) 2px, transparent 2px),
+    #fffaf0;
+  background-size: 22px 22px;
+  border: 3px dashed var(--color-ink);
+  border-radius: var(--radius-xl);
+  padding: 3.25rem 2rem;
+  margin: 1.25rem 0;
+  text-align: center;
+  box-shadow: inset 0 0 0 6px #ffffff;
+}
+
+.gameplay-stub-box {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.95rem;
+}
+
+.gameplay-stub-icon {
+  width: 78px;
+  height: 78px;
+  border-radius: 22px;
+  display: grid;
+  place-items: center;
+  border: 3px solid var(--color-ink);
+  box-shadow: 4px 4px 0 var(--color-ink);
+  animation: bobFloat 3.6s ease-in-out infinite;
+}
+
+.gameplay-stub-box h2 {
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.gameplay-stub-box p {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  line-height: 1.62;
+}
+
+.gameplay-stub-slots {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-top: 0.85rem;
+}
+
+.stub-slot {
+  border: 2.5px dashed var(--color-ink);
+  background: #ffffff;
+  border-radius: var(--radius-md);
+  padding: 1.5rem 0.9rem;
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  box-shadow: 3px 3px 0 rgba(30, 27, 24, 0.14);
+}
+
+.gameplay-footer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+@media (max-width: 680px) {
+  .gameplay-stage {
+    padding: 2.2rem 1.2rem;
+  }
+
+  .gameplay-stub-slots {
+    grid-template-columns: 1fr;
+  }
+}

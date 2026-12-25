@@ -1,0 +1,521 @@
+/* Home Page Styles — Playful Sticker-Book Arcade Landing */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 4.2rem 0 3.8rem;
+  background:
+    radial-gradient(circle at 86% 24%, rgba(255, 212, 59, 0.35), transparent 36%),
+    radial-gradient(circle at 12% 76%, rgba(56, 189, 248, 0.28), transparent 34%),
+    var(--color-bg);
+}
+
+/* Drifting background doodle stickers */
+.bg-sticker {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.72;
+  animation: bobFloat 5s ease-in-out infinite;
+}
+
+.bg-sticker-1 {
+  top: 26px;
+  left: 4%;
+  --tilt: -12deg;
+  animation-duration: 5.5s;
+}
+
+.bg-sticker-2 {
+  bottom: 36px;
+  left: 44%;
+  --tilt: 14deg;
+  animation-duration: 6.2s;
+  animation-delay: 0.8s;
+}
+
+.bg-sticker-3 {
+  top: 32px;
+  right: 5%;
+  --tilt: 10deg;
+  animation-duration: 4.8s;
+  animation-delay: 1.4s;
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-sticker-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.38rem 0.95rem;
+  border-radius: var(--radius-full);
+  background: var(--color-yellow);
+  border: 2.5px solid var(--color-ink);
+  box-shadow: 3px 3px 0 var(--color-ink);
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  transform: rotate(-1.5deg);
+  animation: wiggle 4.2s ease-in-out infinite;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 5.2vw, 4rem);
+  font-weight: 700;
+  line-height: 1.06;
+  margin: 1.2rem 0 1.15rem;
+  color: var(--color-ink);
+}
+
+.hero-highlight {
+  display: inline-block;
+  background: var(--color-mint);
+  padding: 0.04em 0.24em;
+  border-radius: 14px;
+  border: 3px solid var(--color-ink);
+  box-shadow: 4px 4px 0 var(--color-ink);
+  transform: rotate(-1.2deg);
+  margin: 0 0.05em;
+}
+
+.hero-highlight-coral {
+  background: var(--color-coral);
+  color: #ffffff;
+  transform: rotate(1.2deg);
+}
+
+.hero-desc {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  max-width: 540px;
+  line-height: 1.62;
+}
+
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 1.9rem;
+}
+
+.hero-stats-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 2rem;
+}
+
+.hero-mini-chip {
+  background: #ffffff;
+  border: 2.5px solid var(--color-ink);
+  border-radius: var(--radius-md);
+  box-shadow: 3px 3px 0 var(--color-ink);
+  padding: 0.55rem 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 800;
+  font-size: 0.86rem;
+}
+
+/* Right Hero: Playful Mascot Stage */
+.mascot-stage {
+  position: relative;
+  min-height: 410px;
+  display: grid;
+  place-items: center;
+}
+
+.mascot-sunburst {
+  position: absolute;
+  width: 310px;
+  height: 310px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    from 0deg,
+    rgba(255, 212, 59, 0.35) 0deg 15deg,
+    transparent 15deg 30deg
+  );
+  animation: spinSun 32s linear infinite;
+}
+
+@keyframes spinSun {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.mascot-card {
+  position: relative;
+  z-index: 2;
+  width: 240px;
+  height: 256px;
+  background: #ffffff;
+  border: 3px solid var(--color-ink);
+  border-radius: 32px;
+  box-shadow: 8px 8px 0 var(--color-ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 1.4rem;
+  --tilt: -2deg;
+  animation: bobFloat 4.4s ease-in-out infinite;
+}
+
+.mascot-face {
+  animation: wiggle 3.4s ease-in-out infinite;
+}
+
+.mascot-eye {
+  transform-origin: center;
+  animation: mascotBlink 4.2s infinite;
+}
+
+@keyframes mascotBlink {
+  0%,
+  92%,
+  100% {
+    transform: scaleY(1);
+  }
+  95% {
+    transform: scaleY(0.12);
+  }
+}
+
+.mascot-caption {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.mascot-sub {
+  font-size: 0.78rem;
+  font-weight: 800;
+  background: var(--color-sky-soft);
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-full);
+  padding: 0.22rem 0.65rem;
+}
+
+.sticker-float {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.68rem 0.95rem;
+  border-radius: 18px;
+  border: 2.5px solid var(--color-ink);
+  box-shadow: 4px 4px 0 var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--color-ink);
+  animation: bobFloat 4.6s ease-in-out infinite;
+  transition: transform var(--transition-fast);
+}
+
+.sticker-float:hover {
+  transform: scale(1.07) rotate(0deg) !important;
+}
+
+.sf-1 {
+  top: 16px;
+  left: -4px;
+  background: var(--color-sky);
+  --tilt: -7deg;
+  animation-delay: 0.2s;
+}
+
+.sf-2 {
+  top: 38px;
+  right: -2px;
+  background: var(--color-mint);
+  --tilt: 6deg;
+  animation-delay: 1s;
+}
+
+.sf-3 {
+  bottom: 42px;
+  left: 0;
+  background: var(--color-yellow);
+  --tilt: 5deg;
+  animation-delay: 1.7s;
+}
+
+.sf-4 {
+  bottom: 16px;
+  right: 4px;
+  background: var(--color-pink-soft);
+  --tilt: -5deg;
+  animation-delay: 0.6s;
+}
+
+/* Scrolling Ticker Marquee */
+.marquee-bar {
+  background: var(--color-ink);
+  color: var(--color-yellow);
+  border-top: 3px solid var(--color-ink);
+  border-bottom: 3px solid var(--color-ink);
+  padding: 0.72rem 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.marquee-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 2.2rem;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  animation: marqueeScroll 24s linear infinite;
+}
+
+.marquee-bar:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-dot {
+  color: var(--color-coral);
+  font-size: 1.2rem;
+}
+
+/* Sections */
+.home-section {
+  padding: 4rem 0;
+}
+
+.home-section-alt {
+  background: #fff2dc;
+  border-top: 3px solid var(--color-ink);
+  border-bottom: 3px solid var(--color-ink);
+}
+
+.section-header {
+  max-width: 680px;
+  margin-bottom: 2.25rem;
+}
+
+.section-header h2 {
+  font-size: clamp(1.85rem, 3.4vw, 2.45rem);
+  font-weight: 700;
+  margin-top: 0.35rem;
+}
+
+.section-header p {
+  color: var(--color-text-secondary);
+  margin-top: 0.45rem;
+  font-size: 1.02rem;
+  font-weight: 600;
+}
+
+/* Pillar Cards */
+.pillar-card {
+  padding: 1.85rem;
+}
+
+.pillar-card-games {
+  background: linear-gradient(180deg, #ffffff 0%, #fff0eb 100%);
+}
+
+.pillar-card-detector {
+  background: linear-gradient(180deg, #ffffff 0%, #e0f7fa 100%);
+}
+
+.pillar-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 17px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 1.15rem;
+  border: 2.5px solid var(--color-ink);
+  box-shadow: 3px 3px 0 var(--color-ink);
+}
+
+.pillar-card:hover .pillar-icon {
+  animation: wiggle 0.6s ease-in-out;
+}
+
+.pillar-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin: 1.15rem 0 1.5rem;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--color-text-secondary);
+}
+
+.pillar-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+/* Age Category Cards with playful slight tilt */
+.age-card {
+  padding: 0;
+  overflow: hidden;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.age-card:nth-child(odd) {
+  transform: rotate(-1.2deg);
+}
+
+.age-card:nth-child(even) {
+  transform: rotate(1.2deg);
+}
+
+.age-card:hover {
+  transform: rotate(0deg) translate(-3px, -5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.age-card-top {
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2.5px solid var(--color-ink);
+}
+
+.age-card-body {
+  padding: 1.1rem 1.35rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.age-card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #ffffff;
+  color: var(--color-ink);
+  border: 2.5px solid var(--color-ink);
+  box-shadow: 3px 3px 0 var(--color-ink);
+  display: grid;
+  place-items: center;
+}
+
+/* Flow Strip */
+.flow-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.flow-step {
+  background: #ffffff;
+  border: 2.5px solid var(--color-ink);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.flow-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  border: 2.5px solid var(--color-ink);
+  box-shadow: 2px 2px 0 var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 0.75rem;
+}
+
+.flow-step h3 {
+  font-size: 1.12rem;
+  margin-bottom: 0.35rem;
+}
+
+.flow-step p {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+/* Bottom CTA */
+.home-cta-banner {
+  background: var(--color-coral);
+  color: #ffffff;
+  border: 3px solid var(--color-ink);
+  border-radius: var(--radius-xl);
+  box-shadow: 8px 8px 0 var(--color-ink);
+  padding: 2.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.home-cta-banner h2 {
+  color: #ffffff;
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+}
+
+.home-cta-banner p {
+  color: rgba(255, 255, 255, 0.94);
+  font-weight: 600;
+  max-width: 520px;
+  margin-top: 0.45rem;
+}
+
+@media (max-width: 960px) {
+  .hero {
+    padding: 3rem 0 2.75rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .flow-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .flow-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mascot-stage {
+    min-height: 360px;
+  }
+
+  .sticker-float {
+    padding: 0.5rem 0.72rem;
+    font-size: 0.78rem;
+  }
+
+  .home-cta-banner {
+    padding: 2rem 1.4rem;
+  }
+}

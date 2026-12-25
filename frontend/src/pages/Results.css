@@ -1,0 +1,89 @@
+/* Results Page Styles — Party Celebration Card */
+.results-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.results-hero-card {
+  text-align: center;
+  padding: 2.85rem 2.2rem;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 212, 59, 0.45), transparent 36%),
+    radial-gradient(circle at 88% 82%, rgba(56, 189, 248, 0.35), transparent 38%),
+    #ffffff;
+  border: 3px solid var(--color-ink);
+  box-shadow: 8px 8px 0 var(--color-ink);
+}
+
+.results-trophy {
+  width: 88px;
+  height: 88px;
+  border-radius: 26px;
+  background: var(--color-yellow);
+  color: var(--color-ink);
+  border: 3px solid var(--color-ink);
+  box-shadow: 5px 5px 0 var(--color-ink);
+  display: grid;
+  place-items: center;
+  margin: 0 auto 1.25rem;
+  animation: hopBounce 1.7s ease-in-out infinite;
+}
+
+.results-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.9rem 0;
+}
+
+.results-stat-box {
+  background: var(--color-bg);
+  border: 2.5px solid var(--color-ink);
+  border-radius: var(--radius-md);
+  box-shadow: 3px 3px 0 var(--color-ink);
+  padding: 1.2rem;
+}
+
+.results-stat-box small {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--color-text-muted);
+  margin-bottom: 0.3rem;
+}
+
+.results-stat-box strong {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 700;
+}
+
+.unlock-banner {
+  background: var(--color-mint);
+  border: 2.5px solid var(--color-ink);
+  box-shadow: 4px 4px 0 var(--color-ink);
+  color: #ffffff;
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1.3rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 600;
+  margin-bottom: 1.9rem;
+  animation: wiggle 2.6s ease-in-out infinite;
+}
+
+.results-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+@media (max-width: 600px) {
+  .results-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

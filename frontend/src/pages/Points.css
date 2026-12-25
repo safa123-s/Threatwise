@@ -1,0 +1,94 @@
+/* Points Page Styles — Playful Trophy Shelf */
+.points-hero {
+  background: var(--color-sky);
+  color: var(--color-ink);
+  border: 3px solid var(--color-ink);
+  border-radius: var(--radius-xl);
+  box-shadow: 7px 7px 0 var(--color-ink);
+  padding: 2.2rem 2.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.points-hero-value {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 4.6vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--color-ink);
+}
+
+.points-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.95rem;
+}
+
+.points-mini-box {
+  background: #ffffff;
+  border: 2.5px solid var(--color-ink);
+  box-shadow: 4px 4px 0 var(--color-ink);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1.25rem;
+  min-width: 148px;
+}
+
+.points-mini-box small {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--color-text-muted);
+}
+
+.points-mini-box strong {
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  color: var(--color-ink);
+}
+
+.points-table-wrapper {
+  overflow-x: auto;
+}
+
+.points-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.92rem;
+}
+
+.points-table th {
+  padding: 0.85rem 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-ink);
+  background: var(--color-yellow-soft);
+  border-bottom: 2.5px solid var(--color-ink);
+  white-space: nowrap;
+}
+
+.points-table td {
+  padding: 1rem 0.9rem;
+  border-bottom: 2px dashed rgba(30, 27, 24, 0.16);
+  vertical-align: middle;
+  font-weight: 700;
+}
+
+.points-table tbody tr:hover {
+  background: #fff9db;
+}
+
+.points-table tr:last-child td {
+  border-bottom: none;
+}
+
+.points-bar-cell {
+  min-width: 170px;
+}

@@ -1,0 +1,160 @@
+/* Levels Page Styles — Bouncy Board-Game Trail */
+.game-selector-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+}
+
+.levels-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  align-items: center;
+  margin: 1.25rem 0 1.65rem;
+}
+
+.level-path {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  position: relative;
+  padding-left: 0.6rem;
+}
+
+/* Marching dashed board-game path line */
+.level-path::before {
+  content: '';
+  position: absolute;
+  top: 30px;
+  bottom: 30px;
+  left: 42px;
+  width: 6px;
+  background-image: repeating-linear-gradient(
+    180deg,
+    #1e1b18 0px,
+    #1e1b18 12px,
+    transparent 12px,
+    transparent 22px
+  );
+  background-size: 6px 22px;
+  animation: pathMarch 1.1s linear infinite;
+  border-radius: 999px;
+}
+
+@keyframes pathMarch {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 0 22px;
+  }
+}
+
+.level-node-row {
+  display: grid;
+  grid-template-columns: 74px 1fr;
+  align-items: center;
+  gap: 1.2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.level-node-circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 22px;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 700;
+  border: 3px solid var(--color-ink);
+  box-shadow: 4px 4px 0 var(--color-ink);
+}
+
+.level-node-circle.completed {
+  background: var(--color-mint);
+  color: #ffffff;
+}
+
+.level-node-circle.unlocked {
+  background: var(--color-yellow);
+  color: var(--color-ink);
+  animation: hopBounce 1.8s ease-in-out infinite;
+}
+
+.level-node-circle.locked {
+  background: var(--color-locked-light);
+  color: var(--color-locked);
+  border-style: dashed;
+  box-shadow: 2px 2px 0 rgba(30, 27, 24, 0.25);
+}
+
+.level-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.15rem;
+  padding: 1.35rem 1.55rem;
+}
+
+.level-card.completed {
+  background: var(--color-mint-soft);
+}
+
+.level-card.unlocked {
+  background: var(--color-yellow-soft);
+  box-shadow: 6px 6px 0 var(--color-ink);
+}
+
+.level-card.locked {
+  background: #f5f0e7;
+  border-style: dashed;
+  border-color: #9a9085;
+  box-shadow: none;
+  opacity: 0.82;
+}
+
+.level-card-info {
+  flex: 1;
+  min-width: 220px;
+}
+
+.level-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+  margin-top: 0.45rem;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 640px) {
+  .level-path {
+    padding-left: 0;
+  }
+
+  .level-path::before {
+    left: 25px;
+  }
+
+  .level-node-row {
+    grid-template-columns: 56px 1fr;
+    gap: 0.75rem;
+  }
+
+  .level-node-circle {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    font-size: 1.25rem;
+  }
+
+  .level-card {
+    padding: 1.1rem;
+  }
+}

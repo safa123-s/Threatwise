@@ -1,0 +1,171 @@
+/* Threat Detector Page Styles — Playful Safety Toolkit */
+.detector-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.detector-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1.05rem 1.2rem;
+  border-radius: var(--radius-lg);
+  background: #ffffff;
+  border: 2.5px solid var(--color-ink);
+  box-shadow: 4px 4px 0 var(--color-ink);
+  text-align: left;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.detector-tab:hover {
+  transform: translate(-2px, -3px);
+  box-shadow: 6px 6px 0 var(--color-ink);
+  background: var(--color-yellow-soft);
+}
+
+.detector-tab.active {
+  background: var(--color-teal-light);
+  transform: translate(-2px, -3px);
+  box-shadow: 6px 6px 0 var(--color-ink);
+}
+
+.detector-tab-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  border: 2.5px solid var(--color-ink);
+  flex-shrink: 0;
+}
+
+.detector-tab.active .detector-tab-icon {
+  background: var(--color-yellow);
+  animation: wiggle 1.4s ease-in-out infinite;
+}
+
+.detector-tab strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--color-ink);
+}
+
+.detector-tab span {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-text-secondary);
+}
+
+.detector-workspace {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 1.35rem;
+  align-items: start;
+}
+
+.qr-dropzone {
+  position: relative;
+  overflow: hidden;
+  border: 3px dashed var(--color-ink);
+  border-radius: var(--radius-lg);
+  background: var(--color-sky-soft);
+  padding: 2.3rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.78rem;
+  cursor: pointer;
+  transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+/* Fun bouncy scan bar (visual only — no decoding) */
+.qr-dropzone::after {
+  content: '';
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--color-coral);
+  border: 1.5px solid var(--color-ink);
+  animation: qrBounceScan 2.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes qrBounceScan {
+  0%,
+  100% {
+    top: 10%;
+  }
+  50% {
+    top: 86%;
+  }
+}
+
+.qr-dropzone:hover {
+  background: var(--color-yellow-soft);
+  transform: translate(-1px, -2px);
+}
+
+.qr-preview-img {
+  max-height: 155px;
+  border-radius: var(--radius-sm);
+  border: 2.5px solid var(--color-ink);
+  background: #ffffff;
+  padding: 0.4rem;
+  box-shadow: 3px 3px 0 var(--color-ink);
+}
+
+.result-panel-placeholder {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.result-slot {
+  border: 2.5px dashed var(--color-ink);
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.1rem;
+}
+
+.result-slot-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-coral);
+  margin-bottom: 0.3rem;
+}
+
+.result-slot-value {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.detector-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.1rem;
+}
+
+@media (max-width: 900px) {
+  .detector-tabs {
+    grid-template-columns: 1fr;
+  }
+
+  .detector-workspace {
+    grid-template-columns: 1fr;
+  }
+}

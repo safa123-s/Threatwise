@@ -1,0 +1,102 @@
+/* ==========================================================================
+   ThreatWise Design System — Playful Sticker-Arcade Theme
+   Warm cream canvas, chunky ink outlines, solid drop shadows & joyful pops.
+   ========================================================================== */
+
+:root {
+  /* Warm Paper Surfaces */
+  --color-bg: #fff8ee;
+  --color-bg-elevated: #fff2dc;
+  --color-surface: #ffffff;
+  --color-surface-solid: #ffffff;
+  --color-surface-subtle: #fffaf2;
+  --color-surface-hover: #fff0d4;
+
+  /* Crisp Ink Outlines */
+  --color-ink: #1e1b18;
+  --color-border: #1e1b18;
+  --color-border-strong: #1e1b18;
+  --color-border-glow: #1e1b18;
+
+  /* Playful Pop Accents */
+  --color-yellow: #ffd43b;
+  --color-yellow-soft: #fff3b0;
+  --color-coral: #ff6b4a;
+  --color-coral-soft: #ffe3db;
+  --color-mint: #22c55e;
+  --color-mint-soft: #dcfce7;
+  --color-sky: #38bdf8;
+  --color-sky-soft: #e0f2fe;
+  --color-grape: #a855f7;
+  --color-grape-soft: #f3e8ff;
+  --color-pink: #fb7185;
+  --color-pink-soft: #ffe4e6;
+
+  /* Semantic Mapped Roles */
+  --color-primary: #ff6b4a;
+  --color-primary-hover: #f05532;
+  --color-primary-light: #ffe3db;
+  --color-primary-border: #1e1b18;
+
+  --color-teal: #14b8a6;
+  --color-teal-hover: #0d9488;
+  --color-teal-light: #ccfbf1;
+  --color-teal-border: #1e1b18;
+
+  --color-text: #1e1b18;
+  --color-text-secondary: #4a433d;
+  --color-text-muted: #70665c;
+
+  --color-success: #15803d;
+  --color-success-light: #dcfce7;
+  --color-success-border: #1e1b18;
+
+  --color-warning: #b45309;
+  --color-warning-light: #fef3c7;
+  --color-warning-border: #1e1b18;
+
+  --color-danger: #be123c;
+  --color-danger-light: #ffe4e6;
+  --color-danger-border: #1e1b18;
+
+  --color-locked: #6b6259;
+  --color-locked-light: #ece5da;
+  --color-locked-border: #9a9085;
+
+  /* Age Group Sticker Colors */
+  --age-kids: #7e22ce;
+  --age-kids-bg: #f3e8ff;
+  --age-teens: #0369a1;
+  --age-teens-bg: #e0f2fe;
+  --age-adults: #c2410c;
+  --age-adults-bg: #ffedd5;
+  --age-seniors: #0f766e;
+  --age-seniors-bg: #ccfbf1;
+
+  /* Typography */
+  --font-display: 'Fredoka', 'Nunito', system-ui, sans-serif;
+  --font-body: 'Nunito', system-ui, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+
+  /* Spacing & Layout */
+  --container-max: 1180px;
+  --navbar-height: 76px;
+
+  /* Border Widths & Radius */
+  --border-w: 2.5px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Chunky Sticker Drop Shadows */
+  --shadow-xs: 2px 2px 0 #1e1b18;
+  --shadow-sm: 4px 4px 0 #1e1b18;
+  --shadow-md: 6px 6px 0 #1e1b18;
+  --shadow-lg: 8px 8px 0 #1e1b18;
+
+  /* Snappy Bouncy Transitions */
+  --transition-fast: 140ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  --transition-base: 220ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
